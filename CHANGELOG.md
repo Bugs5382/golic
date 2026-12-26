@@ -8,6 +8,10 @@
 
 - feat(licenses): add a generic built-in proprietary template @Bugs5382 (#63)
 
+#### 🐛 Bug Fixes
+
+- fix(licenses): use Proprietary as the SPDX identifier in the built-in template @Bugs5382 (#65)
+
 ### Extra
 
 **Full Changelog**: https://github.com/Bugs5382/golic/compare/v1.2.0...v1.3.0
