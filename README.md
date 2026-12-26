@@ -201,6 +201,32 @@ golic replace -c "2026 MyCompany ltd." -t apacheX
 golic remove -t apacheX
 ```
 
+### Proprietary (closed source)
+
+The built-in `proprietary` license is a short generic notice:
+
+```
+Copyright 2026 Example Co.
+All rights reserved.
+SPDX-License-Identifier: LicenseRef-Proprietary
+```
+
+```bash
+golic inject -t proprietary -c "2026 Example Co."
+```
+
+For your own wording, define a license in `.golic.yaml`. A `proprietary` entry of yours replaces the built-in one:
+
+```yaml
+golic:
+  licenses:
+    proprietary: |
+      Copyright {{copyright}}
+      Property of Example Co. Do not copy.
+```
+
+To move files from your wording to the built-in notice, rename your entry (for example to `old`), run `golic replace -t proprietary -c "2026 Example Co."`, then delete the entry. `replace` only recognises a header while its license is still defined.
+
 ### LICENSE File
 
 `inject` and `replace` can also keep the repository's LICENSE file in line with the template. It is off by default. Turn it on with `--license-file`, which writes `LICENSE` in the directory golic runs in, or `--license-file=PATH` for another name:
@@ -231,7 +257,7 @@ golic:
 | `unlicense` | https://unlicense.org/UNLICENSE |
 | `mit`, `bsd2`, `bsd3`, `isc` | SPDX license-list-data (`text/MIT.txt`, `BSD-2-Clause.txt`, `BSD-3-Clause.txt`, `ISC.txt`) |
 
-The LGPL is a set of additions to the GPL, so an LGPL project usually ships the GPL text too (as `COPYING`). The `copyright` template and licenses defined in your own `.golic.yaml` have no official text: with the option on, golic stops with an error for them.
+The LGPL is a set of additions to the GPL, so an LGPL project usually ships the GPL text too (as `COPYING`). The `copyright` and `proprietary` templates and licenses defined in your own `.golic.yaml` have no official text: with the option on, golic stops with an error for them.
 
 ### CI/CD Integration
 

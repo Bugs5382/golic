@@ -32,6 +32,12 @@ golic:
       WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
       See the License for the specific language governing permissions and
       limitations under the License.
+    # Source: golic's own generic notice for closed source. LicenseRef- is how SPDX
+    # names a licence that is not on its list. Your own `proprietary` entry wins.
+    proprietary: |
+      Copyright {{copyright}}
+      All rights reserved.
+      SPDX-License-Identifier: LicenseRef-Proprietary
     # Source: golic's own proprietary notice.
     copyright: |
       Proprietary License
