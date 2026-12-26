@@ -1,5 +1,17 @@
 # Golic Change Log
 
+## v1.3.0 - 2026-12-26
+
+### What Changed 👀
+
+#### 🚀 Features
+
+- feat(licenses): add a generic built-in proprietary template @Bugs5382 (#63)
+
+### Extra
+
+**Full Changelog**: https://github.com/Bugs5382/golic/compare/v1.2.0...v1.3.0
+
 ## v1.2.0 - 2026-09-30
 
 ### What Changed 👀
