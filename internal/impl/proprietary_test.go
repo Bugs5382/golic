@@ -29,7 +29,7 @@ func TestBuiltinProprietaryLicense(t *testing.T) {
 	got, modified := runWith(t, internal.LicenseInject, "proprietary", holder, "", map[string]string{"a.go": "package a\n"})
 
 	assert.Equal(t, 1, modified)
-	assert.Contains(t, got["a.go"], "Copyright 2026 Example Co.\nAll rights reserved.\nSPDX-License-Identifier: LicenseRef-Proprietary\n")
+	assert.Contains(t, got["a.go"], "Copyright 2026 Example Co.\nAll rights reserved.\nSPDX-License-Identifier: Proprietary\n")
 }
 
 func TestLocalProprietaryWordingWinsOverBuiltin(t *testing.T) {
@@ -38,7 +38,7 @@ func TestLocalProprietaryWordingWinsOverBuiltin(t *testing.T) {
 	got, _ := runWith(t, internal.LicenseInject, "proprietary", holder, local, map[string]string{"a.go": "package a\n"})
 
 	assert.Contains(t, got["a.go"], "Property of Example Co.")
-	assert.NotContains(t, got["a.go"], "LicenseRef-Proprietary")
+	assert.NotContains(t, got["a.go"], "SPDX-License-Identifier: Proprietary")
 }
 
 // A project moving off its own header keeps the old wording under another name,

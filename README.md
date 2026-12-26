@@ -208,7 +208,7 @@ The built-in `proprietary` license is a short generic notice:
 ```
 Copyright 2026 Example Co.
 All rights reserved.
-SPDX-License-Identifier: LicenseRef-Proprietary
+SPDX-License-Identifier: Proprietary
 ```
 
 ```bash
