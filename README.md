@@ -225,7 +225,7 @@ golic:
       Property of Example Co. Do not copy.
 ```
 
-To move files from your wording to the built-in notice, rename your entry (for example to `old`), run `golic replace -t proprietary -c "2026 Example Co."`, then delete the entry. `replace` only recognises a header while its license is still defined.
+To move files from your wording to the built-in notice, rename your entry (for example to `old`), run `golic replace -t proprietary -c "2026 Example Co."`, then delete the entry. `replace` only recognises a header while its license is still defined. The same applies the other way: if you add your own `proprietary` after stamping with the built-in, copy the built-in text into your config under another name until `replace` has run.
 
 ### LICENSE File
 
